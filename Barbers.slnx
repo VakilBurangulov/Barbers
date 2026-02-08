@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Barbers/Barbers.vcxproj" Id="c21c4f0a-c906-4df8-b3cc-d7c44257e8c4" />
+</Solution>
